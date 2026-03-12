@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axiomarket | Put Your Convictions On-Chain</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0c; color: #ffffff; scroll-behavior: smooth; }
+        .bg-gradient-accent { background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); }
+        .text-gradient { background: linear-gradient(135deg, #818cf8 0%, #c084fc 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass-card { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+        .nav-link:hover { color: #a855f7; transition: 0.3s; }
+    </style>
+</head>
+<body class="selection:bg-purple-500/30">
+
+    <nav class="fixed w-full z-50 glass-card border-t-0 border-x-0">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter flex items-center gap-2">
+                <i data-lucide="layers" class="text-purple-500"></i> Axiomarket 
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#how-it-works" class="nav-link">How it Works</a>
+                <a href="#technology" class="nav-link">Technology</a>
+                <a href="#roadmap" class="nav-link">Roadmap</a>
+            </div>
+            <a href="#whitepaper" class="bg-gradient-accent px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition">Whitepaper</a>
+        </div>
+    </nav>
+
+    <header class="pt-40 pb-24 px-6 text-center max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+            Put Your <span class="text-gradient">Convictions</span> On-Chain.
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 leading-relaxed">
+            Axiomarket is a peer-to-peer prediction platform where anyone can challenge another person’s belief about the future.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="#whitepaper" class="bg-gradient-accent px-8 py-4 rounded-xl font-bold text-lg shadow-lg shadow-purple-500/20 hover:scale-105 transition-transform">
+                Read the Whitepaper 
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 bg-white/[0.02]">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Redefining Belief </h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Axiomarket is a decentralized platform where users can challenge each other on predictions about future events. 
+                    </p>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Instead of relying on crowd markets, Axiomarket allows <strong>direct one-on-one prediction contracts</strong>. 
+                        Both participants stake funds in a smart contract. When the prediction resolves, the winner receives the combined stake. 
+                    </p>
+                    <p class="text-purple-400 font-semibold italic">
+                        This creates a system where beliefs are backed by real conviction.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-purple-500/20">
+                    <i data-lucide="shield-check" class="w-12 h-12 text-purple-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-white">Direct Accountability</h3>
+                    <p class="text-sm text-gray-400">We turn spoken predictions into immutable on-chain contracts on the Avalanche blockchain. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">The Axiom Process </h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/50 rounded-full flex items-center justify-center mx-auto mb-6 text-purple-400 font-bold">1</div>
+                    <h3 class="font-bold mb-2">Create a Prediction </h3>
+                    <p class="text-sm text-gray-500">A user creates a prediction and defines the conditions.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/50 rounded-full flex items-center justify-center mx-auto mb-6 text-purple-400 font-bold">2</div>
+                    <h3 class="font-bold mb-2">Accept the Challenge </h3>
+                    <p class="text-sm text-gray-500">Another user accepts the prediction and stakes the same amount. </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/50 rounded-full flex items-center justify-center mx-auto mb-6 text-purple-400 font-bold">3</div>
+                    <h3 class="font-bold mb-2">Funds Locked </h3>
+                    <p class="text-sm text-gray-500">The funds are held in a smart contract on the blockchain. </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/50 rounded-full flex items-center justify-center mx-auto mb-6 text-purple-400 font-bold">4</div>
+                    <h3 class="font-bold mb-2">Outcome Resolution </h3>
+                    <p class="text-sm text-gray-500">An oracle verifies the outcome and the winner receives the funds. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-purple-900/10">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-12 text-white">Why Choose Axiomarket?</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="p-6 glass-card rounded-xl">
+                    <i data-lucide="users" class="mx-auto mb-4 text-blue-400"></i>
+                    <p class="text-sm font-semibold">Peer-to-peer prediction markets </p>
+                </div>
+                <div class="p-6 glass-card rounded-xl">
+                    <i data-lucide="eye" class="mx-auto mb-4 text-blue-400"></i>
+                    <p class="text-sm font-semibold">Transparent on-chain settlement </p>
+                </div>
+                <div class="p-6 glass-card rounded-xl">
+                    <i data-lucide="zap" class="mx-auto mb-4 text-blue-400"></i>
+                    <p class="text-sm font-semibold">Conviction-based predictions </p>
+                </div>
+                <div class="p-6 glass-card rounded-xl">
+                    <i data-lucide="unlock" class="mx-auto mb-4 text-blue-400"></i>
+                    <p class="text-sm font-semibold">No centralized control </p>
+                </div>
+            </div>
+            <p class="text-gray-400 max-w-2xl mx-auto">
+                Inspired by pioneers like <strong>Polymarket</strong> and <strong>Augur</strong>, Axiomarket narrows the focus to <strong>direct challenges between individuals</strong>, ensuring skin in the game for every claim. 
+            </p>
+        </div>
+    </section>
+
+    <section id="technology" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h2 class="text-3xl font-bold mb-6">Built for Speed and Security </h2>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-center gap-3"><i data-lucide="code-2" class="text-purple-500 w-5"></i> Robust Smart Contracts </li>
+                    <li class="flex items-center gap-3"><i data-lucide="lock" class="text-purple-500 w-5"></i> Decentralized Blockchain Escrow </li>
+                    <li class="flex items-center gap-3"><i data-lucide="globe" class="text-purple-500 w-5"></i> Distributed Oracle Verification </li>
+                </ul>
+                <div class="mt-8 pt-8 border-t border-white/10">
+                    <p class="text-sm uppercase tracking-widest text-gray-500 mb-2">Launching on</p>
+                    <div class="text-2xl font-bold text-red-500">AVALANCHE </div>
+                </div>
+            </div>
+            <div class="flex-1 glass-card p-1 text-center rounded-3xl group overflow-hidden">
+                <div class="bg-gray-900 p-12 rounded-[calc(1.5rem-1px)]">
+                    <i data-lucide="cpu" class="w-20 h-20 text-purple-500/20 mx-auto group-hover:scale-110 transition duration-500"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="whitepaper" class="py-24 px-6 border-y border-white/5">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4">Understand the Protocol</h2>
+        <p class="text-gray-400 mb-8">Download the full whitepaper to explore the mathematical models and governance design.</p>
+        <div class="inline-flex gap-4">
+            <a href="C:\Users\HP\Desktop\Axiomarket White paper.pdf" 
+               download="Axiomarket_Whitepaper.pdf" 
+               class="bg-white text-black px-6 py-3 rounded-lg font-bold flex items-center gap-2 hover:bg-gray-200 transition">
+                <i data-lucide="download"></i> Download PDF
+            </a>
+            
+            <a href="C:\Users\HP\Desktop\Axiomarket White paper.pdf" 
+               target="_blank" 
+               class="border border-white/20 px-6 py-3 rounded-lg font-bold hover:bg-white/5 transition flex items-center gap-2">
+                Read Online
+            </a>
+        </div>
+    </div>
+</section>
+
+    <section id="roadmap" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">The Journey Ahead </h2>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="p-6 glass-card rounded-xl border-l-4 border-l-purple-500">
+                    <span class="text-xs font-bold text-purple-500">PHASE 1 </span>
+                    <h4 class="font-bold mt-2">Concept & Whitepaper </h4>
+                </div>
+                <div class="p-6 glass-card rounded-xl opacity-60">
+                    <span class="text-xs font-bold text-gray-500">PHASE 2 </span>
+                    <h4 class="font-bold mt-2">Prototype Development </h4>
+                </div>
+                <div class="p-6 glass-card rounded-xl opacity-60">
+                    <span class="text-xs font-bold text-gray-500">PHASE 3 </span>
+                    <h4 class="font-bold mt-2">Testnet Launch</h4>
+                </div>
+                <div class="p-6 glass-card rounded-xl opacity-60">
+                    <span class="text-xs font-bold text-gray-500">PHASE 4 </span>
+                    <h4 class="font-bold mt-2">Mainnet Launch</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-bold tracking-tighter">Axiomarket</div>
+            <div class="flex gap-8 text-sm text-gray-500">
+                <a href="#" class="hover:text-white transition">Whitepaper</a>
+                <a href="#" class="hover:text-white transition">GitHub</a>
+                <a href="#" class="hover:text-white transition">Documentation</a>
+                <a href="https://t.me/axiomarketofficial" class="hover:text-white transition">Community</a>
+            </div>
+            <div class="text-xs text-gray-600">© 2024 Axiomarket. Built on Avalanche.</div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
